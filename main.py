@@ -1,7 +1,6 @@
-from src.tools.tools import web_search,scrape_url
+from src.pipeline.pipeline import run_reasearch_pipeline
 from rich import print
-# output = web_search("give the update on microsoft outage")
-# print(output)
 
-output = scrape_url("https://imisofts.com/blog/microsoft-outage")
-print(output)
+topic = "what is the impact of ai on job market in 2026"
+output = run_reasearch_pipeline(topic)
+print(output)   
